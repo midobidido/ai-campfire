@@ -1,0 +1,2 @@
+Run ID,Date,Project Code,Prompt Name,Element Key,Variables (JSON),Provider/Model,Seed/Params,Output (Text),Linked Asset Names
+RUN-0001,2025-08-12,LB,Character Bio v1,LB:Character:chuckles,"{""name"": ""Chuckles"", ""project"": ""Loopborn Saga"", ""personality"": ""loyal, chaotic good"", ""quirks"": ""time-scent, goofy swagger""}",ChatGPT / GPT-5,temp=0.7,"Chuckles, a fuzz-bearded mini schnauzer turned AI, can literally smell time going wrong...",chuckles_concept_v1.png

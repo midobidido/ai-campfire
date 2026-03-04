@@ -1,0 +1,5 @@
+Element Key,Attribute Name,Attribute Value,Unit/Type,Source/Notes
+LB:Vehicle:van-doom,Crew Capacity,6,count,Core crew size target
+LB:Vehicle:van-doom,Drive,Fold Drive (Kohler lineage),text,Origin joke evolved into canon
+LB:Character:chuckles,Quirk,Smells time loops,text,Signature line
+LB:Artifact:kairospan,Designation Format,TA-[System]-[TailCount],text,Per Kairospan logic

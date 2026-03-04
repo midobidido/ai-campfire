@@ -1,0 +1,11 @@
+Prompt Name,Purpose,Applies To Types,Project Code,Prompt Template (with {{variables}}),Default Variables (JSON),Output Type,Notes
+Character Bio v1,"Generate a tight, voicey character bio",Character,LB,"Write a compact, voicey bio for the character {{name}} in the {{project}} universe.
+Personality anchors: {{personality}}.
+Key quirks: {{quirks}}.
+Keep it under 120 words; avoid purple prose.","{""project"": ""Loopborn Saga"", ""personality"": ""loyal, chaotic good"", ""quirks"": ""time-scent, goofy swagger""}",Text,Good for quick codex entries.
+Ship One-Pager v1,Summarize a vehicle's core specs + vibe,Vehicle,LB,"Create a one-pager for the ship {{name}} including:
+- Hook line (max 20 words)
+- Core specs (3-5 bullets)
+- Signature maneuvers (2-3)
+- Aesthetic vibe sentence
+Keep tone cinematic but concise.","{""name"": ""Van Doom""}",Text,Pairs with visual asset generation.

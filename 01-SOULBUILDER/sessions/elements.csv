@@ -1,0 +1,4 @@
+Element Name,Element Type,Project Code,Canonical?,One-liner,Short Summary,Inspiration,Parent Element,Status,Version,Owner,Tags,Element Key
+Chuckles,Character,LB,Yes,Mini schnauzer turned time-sensing chaos wizard AI.,Fuzzy chaos captain; senses loops; comic relief with hidden gravitas.,Chewy the mini schnauzer + wizard archetype,Van Doom,Draft,0.1.0,Mike Van Doorn,crew;ai;dog;loopborn,LB:Character:chuckles
+Van Doom,Vehicle,LB,Yes,A battleship that flies like a bar fight and a ballet.,Hybrid of Falcon swagger + Star Destroyer menace. Time-tech onboard.,Star Wars vibes filtered through Chuckles' memory,,Draft,0.2.0,Mike Van Doorn,ship;battleship;fold-drive,LB:Vehicle:van-doom
+Kairospan,Artifact,LB,Yes,Artifact projector that names/reads Time Anomalies (TA-*).,Interface to spirals; generates designations and helps crack loops.,Ancient Velari tech,,Draft,0.1.0,Mike Van Doorn,artifact;time;velari,LB:Artifact:kairospan
